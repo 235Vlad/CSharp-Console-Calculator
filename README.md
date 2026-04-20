@@ -50,6 +50,3 @@ Result: 8
 * `CalculatorUI` — handles user input/output
 * `Program` — entry point
 
-## Author
-
-Beginner C# project for learning purposes
